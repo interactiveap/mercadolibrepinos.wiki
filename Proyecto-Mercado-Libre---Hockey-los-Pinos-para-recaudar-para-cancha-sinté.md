@@ -15,7 +15,7 @@ Estas son las publicaciones que tenemos vigentes:
 - **Filmadora Daewoo 5.1 Oportunidad. Única** http://articulo.mercadolibre.com.ar/MLA-625312657-filmadora-daewoo-51-oportunidad-unica-_JM
 - **Sillas Butacas Tandem Bancos de 3 sillas** http://articulo.mercadolibre.com.ar/MLA-626498062-sillas-butacas-tandem-bancos-_JM
 - **Campera Ciclismo Lima De Neoprene** http://articulo.mercadolibre.com.ar/MLA-606472602-campera-ciclismo-lima-de-neoprene-_JM
-- **Parlante MyAmp amplificador de 5W** http://articulo.mercadolibre.com.ar/MLA-641845533-parlante-myamp-amplificador-de-5w-sin-uso-_JM
+- **Parlante MyAmp amplificador de 5W** http://articulo.mercadolibre.com.ar/MLA-642156135-parlante-myamp-amplificador-de-5w-_JM
 - **Short Lila Adidas Original Nuevo Modelo Ultra Short W** http://articulo.mercadolibre.com.ar/MLA-621583394-short-lila-adidas-original-nuevo-modelo-ultra-short-w-_JM
 - **Calculadora Con Rollo Excelente Estado** http://articulo.mercadolibre.com.ar/MLA-638762223-calculadora-con-rollo-excelente-estado-_JM
 
